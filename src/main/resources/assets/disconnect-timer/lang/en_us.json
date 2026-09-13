@@ -5,5 +5,7 @@
   "disconnect_timer.config.timer": "Enable Timer (in sec)",
   "disconnect_timer.config.timer.tooltip": "How long it takes for the Button to Enable(in seconds)",
   "disconnect_timer.config.enable_singleplayer": "Enable Singleplayer",
-  "disconnect_timer.config.enable_singleplayer.tooltip" : "If the mod's functionality should appy to Singleplayer"
+  "disconnect_timer.config.enable_singleplayer.tooltip" : "If the mod's functionality should appy to Singleplayer",
+  "key.category.disconnect_timer.keybinds": "Disconnect Timer",
+  "keybinds.disconnect_timer.bypass_timer": "Timer Bypass Key"
 }

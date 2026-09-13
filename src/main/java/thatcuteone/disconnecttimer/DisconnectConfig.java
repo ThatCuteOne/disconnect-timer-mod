@@ -71,12 +71,3 @@ public class DisconnectConfig {
                 .build();
     }
 }
-
-
-
-// public final class DisconnectTimerConfig {
-//     private DisconnectTimerConfig() {
-//     }
-
-//     public static final DisconnectConfig config = ConfigManager.getConfig();
-// }

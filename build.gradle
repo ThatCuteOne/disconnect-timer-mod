@@ -17,7 +17,7 @@ repositories {
     }
     maven {
         name = "Terraformers"
-        url = "https://maven.terraformersmc.com/repository/maven-terraformers"
+        url = "https://maven.terraformersmc.com/"
     }
 	// Add repositories to retrieve artifacts from in here.
 	// You should only use this when depending on other mods because

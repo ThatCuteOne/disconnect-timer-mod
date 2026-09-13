@@ -12,6 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import thatcuteone.disconnecttimer.ConfigManager;
 import thatcuteone.disconnecttimer.DisconnectConfig;
+import thatcuteone.disconnecttimer.DisconnectTimerClient;
 
 
 @Mixin(PauseScreen.class)
@@ -45,12 +46,13 @@ public class GameMenuScreenMixin {
             return;
         }
         timer -= 0.05d;
-        if (this.disconnectButton != null && timer <= 0) {;
+        if (this.disconnectButton != null && timer <= 0) {
             this.disconnectButton.setMessage(original_text);
             this.disconnectButton.active = true;
         }
         else {
             assert this.disconnectButton != null;
+            this.disconnectButton.active = DisconnectTimerClient.bypassHeld;
             this.disconnectButton.setMessage(
                     Component.literal(String.format("%s (%.1fs)",original_text.getString(), timer))
             );
