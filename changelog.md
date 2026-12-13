@@ -1,2 +1,1 @@
-- update to 26.3
-- add "Timer Bypass" keybind(enables the disconnect button while pressing it)
+- update to 26.4
